@@ -741,7 +741,7 @@ const StyledWrapper = styled.div`
   .card .content .service-info-bar .feature-item { display: flex; flex-direction: column; align-items: center; gap: 2px; flex: 1; padding: 6px; border-radius: 8px; transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease; border: none; box-shadow: none; background: transparent; }
   .card .content .service-info-bar .feature-item:hover { background: transparent; transform: translateY(-1px); box-shadow: none; }
   .card .content .service-info-bar .feature-item:active { transform: translateY(0); }
-  .card .content .service-info-bar .feature-item:focus-visible { outline: 2px solid #2563EB; outline-offset: 2px; background: rgba(37, 99, 235, 0.09); }
+  .card .content .service-info-bar .feature-item:focus-visible { outline: 0; background: transparent; }
   .card .content .service-info-bar .feature-icon { width: 16px; height: 16px; color: #2563EB; flex-shrink: 0; }
   .card .content .service-info-bar .feature-text { font-family: 'Tajawal', 'IBM Plex Sans Arabic', 'Cairo', sans-serif; font-weight: 700; font-size: 0.62rem; color: #1f2937; line-height: 1.2; text-align: center; }
 
