@@ -172,7 +172,7 @@ export default function LuxuryFeatureSection() {
                 <div className="text-[11px] font-semibold text-slate-800 truncate">فئات <span className="font-extrabold text-slate-900">متعددة</span></div>
               </div>
               <div className="flex flex-col items-center gap-1">
-                <Node icon={Globe2} label="توافق عالمي" desc="استخدام عالمي" color={colors.green} />
+                <Node icon={Globe2} label="عالمي" desc="استخدام عالمي" color={colors.green} />
                 <div className="text-[11px] font-semibold text-slate-800 truncate">توافق <span className="font-extrabold text-slate-900">عالمي</span></div>
               </div>
               <div className="flex flex-col items-center gap-1">
