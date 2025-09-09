@@ -118,33 +118,14 @@ const Node = ({ icon: Icon, label, desc, color }) => {
 };
 
 const GlassTile = ({ icon: Icon, label, color }) => (
-  <motion.div
-    className={cn(
-      "glass-tile group relative w-full rounded-xl px-4 py-3 text-center bg-transparent shadow-none outline-none ring-0"
-    )}
-    style={{ border: 0, boxShadow: 'none', background: 'transparent', outline: 0 }}
-    whileHover={{ y: -2 }}
-    transition={{ type: "spring", stiffness: 250, damping: 20 }}
-  >
-    <div className={cn("mx-auto mb-1 flex h-[18px] w-[18px] items-center justify-center rounded-[4px] bg-transparent")}
-    >
+  <div className="glass-tile-clean group relative w-full px-1 py-1 text-center bg-transparent">
+    <div className="mx-auto mb-1 flex h-[18px] w-[18px] items-center justify-center">
       <Icon className={cn("h-3 w-3", color.icon)} />
     </div>
     <div className="text-[10px] font-semibold text-slate-700 truncate" dir="rtl">
       {label}
     </div>
-    {/* inner glow */}
-    <div className="pointer-events-none absolute inset-0 rounded-xl ring-0 group-hover:ring-1 ring-white/30 transition-all" />
-    {/* diagonal shine */}
-    <div className="pointer-events-none absolute inset-0 rounded-xl overflow-hidden">
-      <motion.div
-        className="absolute -left-10 -top-10 h-20 w-36 rotate-[35deg] bg-white/20"
-        initial={{ x: -80, opacity: 0 }}
-        whileHover={{ x: 220, opacity: 0.5 }}
-        transition={{ duration: 0.6, ease: "easeInOut" }}
-      />
-    </div>
-  </motion.div>
+  </div>
 );
 
 const colors = {
