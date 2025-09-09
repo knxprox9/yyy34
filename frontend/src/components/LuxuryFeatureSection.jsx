@@ -122,6 +122,7 @@ const GlassTile = ({ icon: Icon, label, color }) => (
     className={cn(
       "glass-tile group relative w-full rounded-xl px-4 py-3 text-center bg-transparent shadow-none outline-none ring-0"
     )}
+    style={{ border: 0, boxShadow: 'none', background: 'transparent', outline: 0 }}
     whileHover={{ y: -2 }}
     transition={{ type: "spring", stiffness: 250, damping: 20 }}
   >
