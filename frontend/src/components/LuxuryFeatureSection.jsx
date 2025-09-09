@@ -200,6 +200,7 @@ export default function LuxuryFeatureSection() {
           {/* Column under "باقات" */}
           <div className="flex flex-col items-center gap-2">
             <GlassTile icon={Percent} label="خصومات" color={colors.orange} />
+            <GlassTile icon={Gift} label="هدايا" color={colors.purple} />
           </div>
         </div>
       </div>
