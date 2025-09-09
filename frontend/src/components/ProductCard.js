@@ -860,6 +860,14 @@ const StyledWrapper = styled.div`
   @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 
   /* تحسينات شاشة صغيرة جداً */
+
+/* إزالة أي إطار حول عناصر الشبكة داخل القسم الفخم */
+.glass-tile, .glass-tile * {
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
   @media (max-width: 390px) {
     .card .content .service-info-bar {
       margin-left: -14px;
