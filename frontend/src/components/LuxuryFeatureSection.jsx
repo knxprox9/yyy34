@@ -168,7 +168,7 @@ export default function LuxuryFeatureSection() {
             <div className="absolute left-3 right-3 top-8 -translate-y-1/2 grid grid-cols-3 gap-4">
               {/* Three nodes */}
               <div className="flex flex-col items-center gap-1">
-                <Node icon={Layers} label="فئات متعددة" desc="خيارات واسعة" color={colors.purple} />
+                <Node icon={Layers} label="فئات" desc="خيارات واسعة" color={colors.purple} />
                 <div className="text-[11px] font-semibold text-slate-800 truncate">فئات <span className="font-extrabold text-slate-900">متعددة</span></div>
               </div>
               <div className="flex flex-col items-center gap-1">
