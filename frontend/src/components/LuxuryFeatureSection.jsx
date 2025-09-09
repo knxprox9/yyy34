@@ -176,7 +176,7 @@ export default function LuxuryFeatureSection() {
                 <div className="text-[11px] font-semibold text-slate-800 truncate">توافق <span className="font-extrabold text-slate-900">عالمي</span></div>
               </div>
               <div className="flex flex-col items-center gap-1">
-                <Node icon={Sparkles} label="باقات مرنة" desc="خطط مرنة" color={colors.orange} />
+                <Node icon={Sparkles} label="باقات" desc="خطط مرنة" color={colors.orange} />
                 <div className="text-[11px] font-semibold text-slate-800 truncate">باقات <span className="font-extrabold text-slate-900">مرنة</span></div>
               </div>
             </div>
