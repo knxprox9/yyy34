@@ -120,7 +120,7 @@ const Node = ({ icon: Icon, label, desc, color }) => {
 const GlassTile = ({ icon: Icon, label, color }) => (
   <motion.div
     className={cn(
-      "group relative w-full rounded-xl px-4 py-3 text-center bg-transparent shadow-none outline-none ring-0"
+      "glass-tile group relative w-full rounded-xl px-4 py-3 text-center bg-transparent shadow-none outline-none ring-0"
     )}
     whileHover={{ y: -2 }}
     transition={{ type: "spring", stiffness: 250, damping: 20 }}
