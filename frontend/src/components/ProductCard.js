@@ -861,6 +861,15 @@ const StyledWrapper = styled.div`
 
   /* تحسينات شاشة صغيرة جداً */
 
+/* عناصر الشبكة النظيفة بدون أطر */
+.glass-tile-clean, .glass-tile-clean * {
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  background: transparent !important;
+}
+
+
 /* إزالة أي إطار حول عناصر الشبكة داخل القسم الفخم */
 .glass-tile, .glass-tile * {
   border: none !important;
