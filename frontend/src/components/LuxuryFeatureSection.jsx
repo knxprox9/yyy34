@@ -184,17 +184,21 @@ export default function LuxuryFeatureSection() {
         </div>
       </div>
 
-      {/* Secondary Row - glass tiles */}
+      {/* Secondary Row - align columns under Nodes */}
       <div className="mt-3">
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 md:grid-cols-2">
-          <GlassTile icon={Wallet} label="مالية" color={colors.blue} />
-          <div className="flex items-center gap-2">
-            <div className="h-1 w-1 rounded-full bg-slate-400/60" />
+        <div className="px-3 grid grid-cols-3 gap-4 items-start">
+          {/* Column under "فئات متعددة" */}
+          <div className="flex flex-col items-center gap-2">
+            <GlassTile icon={Wallet} label="مالية" color={colors.blue} />
             <GlassTile icon={Gamepad2} label="ألعاب" color={colors.purple} />
+            <GlassTile icon={ShoppingBag} label="تسوّق" color={colors.green} />
           </div>
-          <GlassTile icon={ShoppingBag} label="تسوّق" color={colors.green} />
-          <div className="flex items-center gap-2">
-            <div className="h-1 w-1 rounded-full bg-slate-400/60" />
+
+          {/* Middle column below "توافق عالمي" left intentionally empty for alignment */}
+          <div className="flex flex-col items-center gap-2"></div>
+
+          {/* Column under "باقات" */}
+          <div className="flex flex-col items-center gap-2">
             <GlassTile icon={Percent} label="خصومات" color={colors.orange} />
           </div>
         </div>
