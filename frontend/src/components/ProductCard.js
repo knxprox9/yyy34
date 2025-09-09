@@ -739,7 +739,7 @@ const StyledWrapper = styled.div`
 
   .card .content .service-info-bar .service-features { display: flex; justify-content: space-between; gap: 6px; margin-top: 8px; padding-top: 8px; border-top: 1px solid #e2e8f0; }
   .card .content .service-info-bar .feature-item { display: flex; flex-direction: column; align-items: center; gap: 2px; flex: 1; padding: 6px; border-radius: 8px; transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease; border: none; box-shadow: none; background: transparent; }
-  .card .content .service-info-bar .feature-item:hover { background: rgba(37, 99, 235, 0.08); transform: translateY(-1px); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+  .card .content .service-info-bar .feature-item:hover { background: transparent; transform: translateY(-1px); box-shadow: none; }
   .card .content .service-info-bar .feature-item:active { transform: translateY(0); }
   .card .content .service-info-bar .feature-item:focus-visible { outline: 2px solid #2563EB; outline-offset: 2px; background: rgba(37, 99, 235, 0.09); }
   .card .content .service-info-bar .feature-icon { width: 16px; height: 16px; color: #2563EB; flex-shrink: 0; }
